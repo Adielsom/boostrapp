@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Financify - O Futuro das Suas Finanças</title>
+    <meta name="description"
+        content="Conta digital sem anuidade, cartões, investimentos simplificados e a segurança de ponta que você merece. Sua vida financeira no controle.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <i class="bi bi-bank fs-4 text-primary"></i> Financify
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#cartao">Cartões</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#recursos">Soluções</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#seguranca">Segurança</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#faq">FAQ</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-primary px-4 fw-bold" href="#cta">Abra sua conta</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="fw-bolder mb-3 text-white">Seu futuro financeiro começa <span
+                            class="text-primary">agora</span>.</h1>
+                    <p class="lead mb-4 fw-light text-white-50">Transparência, facilidade e total controle. Abra sua
+                        conta em minutos e revolucione sua vida financeira.</p>
+                    <a href="#cta" class="btn btn-primary btn-lg px-5 fw-bold shadow-lg">Comece a Economizar</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="cartao" class="py-5 bg-darker">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <img class="img-fluid rounded-4 shadow-lg w-100"
+                        src="https://wallpapers.com/images/hd/credit-card-pictures-lv6n42lyh5sp0tlg.jpg"
+                        alt="Cartões de crédito e débito Financify" loading="lazy" />
+                </div>
+                <div class="col-lg-6">
+                    <p class="section-title text-uppercase small mb-2">Cartões</p>
+                    <h2 class="fw-bolder mb-3 text-white">Liberdade e controle na sua mão.</h2>
+                    <p class="lead text-muted">Com os cartões Financify, você tem crédito e débito sem anuidade,
+                        tecnologia contactless e um aplicativo completo para gerenciar tudo.</p>
+                    <ul class="list-unstyled mt-4 text-white-50">
+                        <li class="mb-2"><i class="bi bi-credit-card-fill text-primary me-2"></i>**Cartão virtual
+                            instantâneo** para compras online seguras</li>
+                        <li class="mb-2"><i class="bi bi-wallet-fill text-primary me-2"></i>**Cashback e pontos** em
+                            todas as suas compras</li>
+                        <li class="mb-2"><i class="bi bi-shield-check-fill text-primary me-2"></i>Ajuste o limite,
+                            bloqueio e desbloqueio pelo app</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="recursos" class="py-5 bg-dark">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-title text-uppercase small mb-2">Soluções</p>
+                <h2 class="fw-bolder text-white">Simplificando suas finanças.</h2>
+                <p class="lead text-muted">Descubra um universo de facilidades criadas para você.</p>
+            </div>
+
+            <div id="recursosCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#recursosCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#recursosCarousel" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#recursosCarousel" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="d-flex justify-content-center">
+                            <div class="card card-product text-center p-4">
+                                <div class="card-body">
+                                    <i class="bi bi-graph-up text-primary mb-3"></i>
+                                    <h5 class="card-title fw-bold">Invista no seu futuro</h5>
+                                    <p class="card-text text-muted">Acesso a investimentos com as melhores taxas, a
+                                        partir de R$ 10.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center">
+                            <div class="card card-product text-center p-4">
+                                <div class="card-body">
+                                    <i class="bi bi-shield-lock-fill text-primary mb-3"></i>
+                                    <h5 class="card-title fw-bold">Segurança de Ponta</h5>
+                                    <p class="card-text text-muted">Sua conta protegida com biometria, token e
+                                        monitoramento 24/7.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center">
+                            <div class="card card-product text-center p-4">
+                                <div class="card-body">
+                                    <i class="bi bi-credit-card-2-front-fill text-primary mb-3"></i>
+                                    <h5 class="card-title fw-bold">Cartão sem Anuidade</h5>
+                                    <p class="card-text text-muted">Liberdade de ter um cartão com crédito e débito, sem
+                                        pagar nada.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#recursosCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#recursosCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+
+            <div class="row g-4 mt-5">
+                <div class="col-lg-4">
+                    <div class="card card-product p-4 text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-currency-dollar text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">Conta Digital Gratuita</h5>
+                            <p class="card-text text-muted">PIX ilimitado, boletos, recargas e muito mais. Tudo sem
+                                tarifas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card card-product p-4 text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-graph-up text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">Investimentos Inteligentes</h5>
+                            <p class="card-text text-muted">Comece a investir a partir de R$10. Opções para todos os
+                                perfis, direto pelo app.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card card-product p-4 text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-app-indicator text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">App Intuitivo</h5>
+                            <p class="card-text text-muted">Gerencie suas finanças de forma simples e rápida, na palma
+                                da sua mão.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="seguranca" class="py-5 bg-darker">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 order-2 order-lg-1">
+                    <img class="img-fluid rounded-4 shadow-lg w-100"
+                        src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=1200&auto=format&fit=crop"
+                        alt="Segurança bancária digital" loading="lazy" />
+                </div>
+                <div class="col-lg-6 order-1 order-lg-2">
+                    <p class="section-title text-uppercase small mb-2">Proteção</p>
+                    <h2 class="fw-bolder mb-3 text-white">Sua segurança é nossa <span
+                            class="text-primary">prioridade</span>.</h2>
+                    <p class="lead text-muted">Utilizamos as mais avançadas tecnologias para garantir que seu dinheiro e
+                        seus dados estejam sempre protegidos.</p>
+                    <ul class="list-unstyled mt-4 text-white-50">
+                        <li class="mb-2"><i class="bi bi-fingerprint text-primary me-2"></i>**Biometria e Autenticação**
+                            em duas etapas (2FA)</li>
+                        <li class="mb-2"><i class="bi bi-lock-fill text-primary me-2"></i>**Criptografia de ponta** para
+                            todas as transações</li>
+                        <li class="mb-2"><i class="bi bi-headset text-primary me-2"></i>**Suporte e monitoramento**
+                            antifraude 24/7</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-dark">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card card-product p-4 p-lg-5 text-center">
+                        <div class="card-body">
+                            <i class="bi bi-chat-quote-fill fs-1 text-primary mb-3"></i>
+                            <p class="lead text-white">"Nunca pensei que gerenciar dinheiro seria tão fácil! A Financify
+                                me deu a clareza e o controle que eu precisava. O atendimento é rápido e eficiente."</p>
+                            <div class="d-flex align-items-center justify-content-center gap-3 mt-4">
+                                <img class="rounded-circle border border-primary"
+                                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop"
+                                    alt="Cliente satisfeito" width="60" height="60" loading="lazy" />
+                                <div>
+                                    <strong class="text-white">Isabela Silva</strong>
+                                    <div class="text-muted small">Profissional de Marketing</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-5 bg-darker">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mx-auto text-center mb-5">
+                    <p class="section-title text-uppercase small mb-2">FAQ</p>
+                    <h2 class="fw-bolder text-white">Dúvidas? Nós respondemos.</h2>
+                    <p class="lead text-muted">Confira as perguntas mais comuns sobre a Financify.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion accordion-flush" id="faqAccordion">
+                        <div class="accordion-item card-product mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false"
+                                    aria-controls="collapseOne">
+                                    Como abrir minha conta na Financify?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    O processo é 100% digital e leva apenas alguns minutos. Baixe nosso app, preencha o
+                                    cadastro com seus dados e envie uma foto do seu documento. Simples assim!
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item card-product mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                                    aria-controls="collapseTwo">
+                                    O cartão de crédito tem anuidade?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Não, nosso cartão de crédito e débito não possui anuidade e nem taxas escondidas. O
+                                    que você consome é o que você paga.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item card-product mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+                                    aria-controls="collapseThree">
+                                    Como posso entrar em contato com o suporte?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Você pode nos contatar a qualquer momento pelo chat no aplicativo ou através do
+                                    e-mail de suporte. Nosso time está disponível 24 horas por dia, 7 dias por semana.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5 bg-dark">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <p class="section-title text-uppercase small mb-2">Fale Conosco</p>
+                    <h2 class="fw-bolder text-white">Ainda tem dúvidas?</h2>
+                    <p class="lead text-muted">Preencha o formulário abaixo e entraremos em contato o mais rápido
+                        possível.</p>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Seu nome" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Seu e-mail" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Sua mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg px-5 fw-bold">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta-final text-center">
+        <div class="container">
+            <h2 class="fw-bolder mb-3 text-white">Tudo pronto para dar o próximo passo?</h2>
+            <p class="lead text-white-50">Junte-se a milhares de pessoas que já estão revolucionando suas finanças com a
+                Financify.</p>
+            <a href="#" class="btn btn-outline-light btn-lg mt-3 px-5 fw-bold shadow-lg">Abra sua conta agora</a>
+        </div>
+    </section>
+
+    <footer class="footer text-center text-lg-start py-4">
+        <div class="container">
+            <p class="mb-0 text-white-50">
+                &copy; <span id="year"></span> Financify. Todos os direitos reservados.
+            </p>
+            <div class="d-flex justify-content-center justify-content-lg-start gap-3 mt-3">
+                <a href="#" class="text-white-50"><i class="bi bi-linkedin fs-4"></i></a>
+                <a href="#" class="text-white-50"><i class="bi bi-facebook fs-4"></i></a>
+                <a href="#" class="text-white-50"><i class="bi bi-instagram fs-4"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
